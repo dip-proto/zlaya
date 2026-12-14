@@ -446,7 +446,7 @@ const tile_width = 16;
 const tile_vectors = tile_width / vector_len;
 /// AArch64 can multiply by a single vector lane, so there the matrix kernel loads several inputs of each row at once.
 /// Broadcasting one value at a time is faster elsewhere, WebAssembly on AArch64 included.
-const lane_multiply = builtin.cpu.arch.isAARCH64();
+const lane_multiply = builtin.cpu.arch.isAarch64();
 /// Input rows that the matrix kernel reads together, as many as the registers allow.
 const tile_rows = if (lane_multiply) 5 else 6;
 

@@ -12,7 +12,7 @@ Inference runs locally using native Zig tokenization, safetensors loading, Moder
 
 ## Quick start
 
-Use Zig-nightly.
+Use Zig 0.17.1 or Zig 0.18.
 
 ```sh
 zig build -Doptimize=ReleaseFast

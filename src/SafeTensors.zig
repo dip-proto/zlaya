@@ -227,7 +227,7 @@ fn widenHalves(comptime dtype: DType, comptime lanes: usize, halves: @Vector(lan
 
 /// Only AArch64 is sure to convert half floats with a single instruction.
 /// Elsewhere, `@floatCast` from `f16` can call a function for every value.
-const native_half = builtin.cpu.arch.isAARCH64();
+const native_half = builtin.cpu.arch.isAarch64();
 
 fn halfToSingle(comptime lanes: usize, half: @Vector(lanes, u16)) @Vector(lanes, f32) {
     if (!native_half) return widenHalfBits(lanes, half);
